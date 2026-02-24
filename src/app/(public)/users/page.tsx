@@ -1,9 +1,10 @@
 import React from 'react';
+import {UsersComponent} from "@/components/users/UsersComponent";
 
 const UsersPage = () => {
     return (
         <div>
-            UsersPage
+            <UsersComponent/>
         </div>
     );
 };

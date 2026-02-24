@@ -7,7 +7,6 @@ type Props = {
 
 export const generateMetadata = async ({params}: Props): Promise<Metadata> => {
     const {id} = await params;
-    console.log(id);
     return {
         title: 'User ' + id,
     }
