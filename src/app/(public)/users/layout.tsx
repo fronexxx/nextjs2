@@ -3,6 +3,7 @@ import type {Metadata} from "next";
 
 export const metadata: Metadata = {
     title: "UsersLayout metadata",
+    description: 'UsersLayout description'
 };
 
 interface Props {
